@@ -49,7 +49,12 @@
     "LMB": "좌클릭",
     "RMB": "우클릭",
     "MMB": "휠클릭",
-    "scoreboard": "점수판"
+    "scoreboard": "점수판",
+    "zoom": "줌",
+    "bring it!": "덤벼 봐!",
+    "get back!": "뒤로 빠져!",
+    "select": "Select",
+    "start": "Start"
   },
   "game/core/launch_gate.gdc": {
     "steam needed": "Steam 필요",
@@ -73,7 +78,8 @@
     "after every point the serve goes to the next player": "매 득점마다 다음 선수에게 서브권이 넘어갑니다",
     "the walk out and team intro before the first serve": "첫 서브 전 선수 입장 및 팀 소개 연출을 표시합니다",
     "if the score is at a deuce 4 points after the original amount of points needed, the next team to score wins": "목표 점수에서 4점이 더 지난 듀스 상황이라면, 다음 득점 팀이 승리합니다",
-    "choose where or how cpus get sorted": "CPU를 어디에, 어떻게 배치할지 선택합니다"
+    "choose where or how cpus get sorted": "CPU를 어디에, 어떻게 배치할지 선택합니다",
+    "always show the 10ft line": "10피트 라인을 항상 표시합니다"
   },
   "game/cutscene/credits_data.gdc": {
     "creator": "제작",
@@ -372,7 +378,8 @@
     "%dd ago": "%d일 전",
     "no %s matches yet": "아직 %s 경기가 없어요",
     "custom lobby": "사용자 지정 로비",
-    "quick match": "빠른 대전"
+    "quick match": "빠른 대전",
+    "points": "점수"
   },
   "game/ui/couch_dropin.gdc": {
     "controllers": "컨트롤러",
@@ -761,7 +768,27 @@
     "nobody has finished placement yet": "아직 배치를 완료한 플레이어가 없습니다",
     "division ": "디비전 ",
     "div ": "디비전 ",
-    "missed": "빗나감"
+    "missed": "빗나감",
+    "outdoor": "야외용",
+    "closest": "가장 가까움",
+    "nearby": "근처",
+    "far": "원거리",
+    "worldwide": "전 세계",
+    "recently deleted": "최근 삭제된 항목",
+    "custom match": "사용자 지정 경기",
+    "ranked mode (beta)": "랭크 모드 (베타)",
+    "top 100": "TOP 100",
+    "only when you queue alone": "혼자 매칭할 때만 사용 가능",
+    "ranks": "랭크",
+    "avoid parties": "파티 매칭 피하기",
+    "ranked is one player per screen, no local co-op": "랭크전은 화면당 1인만 플레이할 수 있습니다 (로컬 협동 불가)",
+    "ranked is one player per screen: someone in your party has a guest": "랭크전은 화면당 1인 플레이만 가능합니다: 파티원 중 게스트가 있습니다",
+    "party size too big": "파티 인원이 너무 많습니다",
+    "division %d": "디비전 %d",
+    "looking for a ranked match with friends": "친구와 랭크전 찾는 중",
+    "looking for a ranked match": "랭크전 찾는 중",
+    "any tag": "모든 태그",
+    "any rules": "모든 규칙"
   },
   "game/character/studio/locker_studio.gdc": {
     "just volleyball studio": "Just Volleyball 스튜디오",
@@ -932,7 +959,9 @@
     "away": "어웨이",
     "none": "없음",
     "manual": "수동",
-    "sweat": "땀"
+    "sweat": "땀",
+    "force 10ft line": "10피트 라인 강제 표시",
+    "10ft line": "10피트 라인"
   },
   "game/drills/drill_objective.gdc": {
     "nice!": "나이스!"
@@ -1058,7 +1087,11 @@
     " (expired)": " (만료됨)",
     "sending…": "전송 중…",
     "sent": "전송됨",
-    "ok": "확인"
+    "ok": "확인",
+    "[b]just volleyball online agreement[/b]\n\nby playing online in just volleyball, you agree to the terms below, and confirm that you are at least 13 years of age, in accordance with the steam subscriber agreement. please read everything in detail, then choose whether or not you accept. if you disagree with these terms and are unable to play the game as a result, please contact steam support.\n\n[b]1. respect your fellow player[/b]\nno harassment, hate speech, or personal attacks of any kind, including those based on gender, sexual orientation, disability, appearance, ethnicity, or beliefs. sexually explicit, graphic, or otherwise inappropriate content is also not permitted. treat others with courtesy. use appropriate language, and respect people's boundaries and opinions. do not impersonate temkosoft, our staff, or other players in an attempt to mislead anyone. do not spam, advertise, or attempt to lead anyone off-platform for any reason. this applies everywhere online play reaches, including server and lobby names, the chat system, and anything you personalize, such as created characters and usernames. avatars made to offend, harass, or disrupt other players are a breach of these terms too.\n\n[b]2. fair play for all[/b]\ncheating, exploiting bugs, or doing anything to gain an unfair advantage or ruin the experience for others is strictly prohibited. this includes third-party tools, modifications, or scripts that interfere with normal play. play by the rules so everyone can have fun.\n\n[b]3. game modifications[/b]\nto avoid unexpected interference with online play, modifying the game is strictly prohibited while playing online. this keeps everyone on equal terms so the experience stays fair for all.\n\n[b]4. online connectivity[/b]\nthe quality and stability of online play depend on your internet connection and on the host staying online. sessions may end unexpectedly, freeze, or crash, and uninterrupted service is not guaranteed. a strong, stable connection is recommended, especially when hosting a server.\n\n[b]5. personal data[/b]\nduring online play, basic information such as your steam name, lobby activity, and in-game actions may be visible to other players and used to run multiplayer features and enforce these rules. chat logs are stored and recorded, and may be used to review reports and enforce any suitable punishment for behaviour that breaks these terms. if you have linked your discord account, the same applies to the information it shares.\n\n[b]6. change is good[/b]\nthese terms may be updated or changed at any time. when that happens, a notice will be issued and you will be asked to review this agreement again. continuing to play online after an update means you accept the updated terms.\n\n[b]7. enforcement & acceptance[/b]\nif you are found to be acting against this agreement, whether determined by temkosoft or by a party approved by temkosoft, you may face restrictions on online play. these restrictions may be temporary or permanent depending on the nature and severity of the breach. temkosoft, or any party approved by temkosoft, may also restrict or prohibit your access to online play for any reason deemed necessary, even if that reason is not explicitly stated in these terms. by pressing \"i accept these terms\", you confirm that you have read and agree to everything written above, and you acknowledge that you may lose access to online play as a result of your own actions.\n\nthank you for helping keep your fellow players safe. welcome to the just volleyball community!": "[b]Just Volleyball 온라인 이용약관[/b]\n\nJust Volleyball에서 온라인 플레이를 이용함으로써 귀하는 아래 약관에 동의하며, Steam 이용약관에 따라 만 13세 이상임을 확인합니다. 모든 내용을 자세히 읽은 후 동의 여부를 선택해 주세요. 본 약관에 동의하지 않아 게임을 플레이할 수 없는 경우 Steam 고객지원에 문의하시기 바랍니다.\n\n[b]1. 다른 플레이어 존중[/b]\n성별, 성적 지향, 장애, 외모, 민족 또는 신념을 근거로 한 괴롭힘, 혐오 표현 또는 인신공격 등 모든 형태의 비매너 행위는 금지됩니다. 노골적으로 성적이거나 잔혹하거나 부적절한 콘텐츠 역시 허용되지 않습니다. 다른 플레이어를 예의 있게 대하고, 적절한 언어를 사용하며, 타인의 경계와 의견을 존중하세요. 다른 사람을 속이기 위해 temkosoft, 운영진 또는 다른 플레이어를 사칭하지 마세요. 어떠한 이유로든 스팸, 광고 또는 타인을 외부 플랫폼으로 유도하려는 행위를 하지 마세요. 이 규칙은 서버 및 로비 이름, 채팅 시스템, 그리고 제작한 캐릭터나 사용자 이름 등 온라인 플레이가 닿는 모든 영역에 적용됩니다. 다른 플레이어를 모욕, 괴롭히거나 방해할 목적으로 만든 아바타 또한 본 약관 위반에 해당합니다.\n\n[b]2. 모두를 위한 공정한 플레이[/b]\n치팅, 버그 악용 또는 부당한 이득을 얻거나 다른 플레이어의 경험을 망치는 모든 행위는 엄격히 금지됩니다. 여기에는 정상적인 플레이를 방해하는 제3자 프로그램, 모드 또는 스크립트 사용이 포함됩니다. 모두가 즐길 수 있도록 규칙을 준수해 주세요.\n\n[b]3. 게임 개조[/b]\n온라인 플레이 중 예기치 않은 방해를 방지하기 위해, 온라인 플레이 시 게임 개조는 엄격히 금지됩니다. 이는 모든 플레이어가 동등한 조건에서 공정하게 즐길 수 있도록 하기 위함입니다.\n\n[b]4. 온라인 연결[/b]\n온라인 플레이의 품질과 안정성은 사용자의 인터넷 연결 상태 및 호스트의 온라인 유지 여부에 따라 달라집니다. 세션이 예기치 않게 종료되거나 멈추거나 충돌할 수 있으며, 중단 없는 서비스는 보장되지 않습니다. 특히 서버를 호스팅할 때는 안정적이고 빠른 연결을 권장합니다.\n\n[b]5. 개인 정보[/b]\n온라인 플레이 중 Steam 이름, 로비 활동 및 게임 내 행동과 같은 기본 정보가 다른 플레이어에게 표시될 수 있으며, 멀티플레이어 기능 운영 및 본 규칙 집행을 위해 사용될 수 있습니다. 채팅 로그는 저장 및 기록되며, 신고 검토 및 본 약관 위반 행위에 대한 적절한 제재 조치를 위해 사용될 수 있습니다. Discord 계정을 연동한 경우, 해당 계정을 통해 공유되는 정보에도 동일하게 적용됩니다.\n\n[b]6. 약관 변경[/b]\n본 약관은 언제든지 업데이트되거나 변경될 수 있습니다. 변경 시 공지가 제공되며 본 약관을 다시 검토하도록 요청받게 됩니다. 업데이트 이후에도 온라인 플레이를 계속 이용하면 변경된 약관에 동의한 것으로 간주됩니다.\n\n[b]7. 제재 및 동의[/b]\ntemkosoft 또는 temkosoft가 승인한 주체에 의해 본 약관을 위반한 것으로 판단될 경우, 온라인 플레이 제한 조치를 받을 수 있습니다. 이러한 제한은 위반의 성격과 심각도에 따라 일시적이거나 영구적일 수 있습니다. 또한 temkosoft 또는 temkosoft가 승인한 주체는 본 약관에 명시되지 않은 사유라 하더라도 필요하다고 판단되는 경우 귀하의 온라인 플레이 접근을 제한하거나 금지할 수 있습니다. \"본 약관에 동의합니다\"를 누름으로써 귀하는 위의 모든 내용을 읽고 동의함을 확인하며, 본인의 행위로 인해 온라인 플레이 이용 권한을 상실할 수 있음을 인정합니다.\n\n함께 플레이하는 모든 이들을 안전하게 지켜 주셔서 감사합니다. Just Volleyball 커뮤니티에 오신 것을 환영합니다!",
+    "[b]welcome to ranked mode![/b]\n\n[b]1. ranked is experimental[/b]\nranked mode is new and is constantly being adjusted! matchmaking, points, ranks, rules, stages, and penalties are subject to keep changing over time so that the mode works properly and matches people together fairly. your rank or points may be corrected or reset as part of that work.\n\n[b]2. ranks and resets[/b]\neach mode (2v2, 4v4) has its own rank, per player profile, and ranks reset every month, on the 1st at 12:00 am eastern time. the ranked queue closes 30 minutes before each reset!\n\n[b]3. play to win, play fair[/b]\ncheating, macros, modified game files, exploiting bugs, throwing matches, trading wins, or boosting another player is not allowed. ranked matches are checked automatically, and cheating in ranked is always a permanent ban from the game, not just from ranked.\n\n[b]4. stay in your match[/b]\nleaving a ranked match counts as a loss, costs extra points, and applies a penalty to your account before you can queue up again.\n\n[b]5. matches that do not count[/b]\na match may be called off or left uncounted, for example when a player never loads in or when the two teams report different results. connection quality depends on the players in the match.\n\n[b]6. report what you see[/b]\nreport toxic behavior, cheating, or exploits from the players menu during a match, or afterwards from the match in your career tab!\n\n[b]7. enforcement[/b]\ntemkosoft & any party approved by temkosoft may remove points, reset a rank, or restrict ranked or online play for breaking this agreement or the online agreement.": "[b]랭크 모드에 오신 것을 환영합니다![/b]\n\n[b]1. 랭크 모드는 실험적 기능입니다[/b]\n랭크 모드는 새롭게 도입되어 지속적으로 조정되고 있습니다! 원활한 작동과 공정한 매치메이킹을 위해 매치메이킹, 점수, 랭크, 규칙, 스테이지 및 페널티는 수시로 변경될 수 있습니다. 이 과정에서 랭크나 점수가 보정되거나 초기화될 수 있습니다.\n\n[b]2. 랭크 및 초기화[/b]\n각 모드(2v2, 4v4)는 플레이어 프로필별로 별도의 랭크를 가지며, 랭크는 매달 1일 미국 동부 시간(ET) 기준 자정(오전 12:00)에 초기화됩니다. 랭크 대기열은 초기화 30분 전에 닫힙니다!\n\n[b]3. 승리를 위한 공정한 플레이[/b]\n치팅, 매크로, 게임 파일 변조, 버그 악용, 고의 패배, 승부 조작 또는 대리 랭크(부스팅)는 허용되지 않습니다. 랭크 경기는 자동으로 검사되며, 랭크전에서의 치팅 적발 시 랭크전뿐만 아니라 게임 전체에서 영구 정지됩니다.\n\n[b]4. 경기 이탈 금지[/b]\n랭크 경기에서 이탈하면 패배로 처리되며 추가 점수가 차감되고, 다시 대기열에 참가하기 전까지 계정에 페널티가 적용됩니다.\n\n[b]5. 무효 처리되는 경기[/b]\n플레이어가 아예 로딩되지 않거나 양 팀이 서로 다른 경기 결과를 보고한 경우 등 경기가 취소되거나 집계되지 않을 수 있습니다. 연결 품질은 경기에 참여한 플레이어들의 네트워크 상태에 따라 달라집니다.\n\n[b]6. 위반 행위 신고[/b]\n비매너 행위, 치팅 또는 버그 악용을 목격하면 경기 중 플레이어 메뉴에서 신고하거나, 경기 종료 후 커리어 탭의 경기 기록에서 신고해 주세요!\n\n[b]7. 제재[/b]\ntemkosoft 및 temkosoft가 승인한 주체는 본 약관 또는 온라인 이용약관을 위반할 경우 점수를 회수하거나, 랭크를 초기화하거나, 랭크 또는 온라인 플레이를 제한할 수 있습니다.",
+    "- staff": "- 운영진",
+    "ranked mode agreement": "랭크 모드 이용약관"
   },
   "game/net/quick_play.gdc": {
     "search cancelled": "매치 검색이 취소되었습니다",
@@ -1191,7 +1224,8 @@
     "sets": "세트",
     "queued as a party": "파티로 대기열 참가 중",
     "are you still there?": "계속 플레이 중이신가요?",
-    "move or press any button to stay in the match": "경기에 남으려면 이동하거나 아무 버튼이나 누르세요"
+    "move or press any button to stay in the match": "경기에 남으려면 이동하거나 아무 버튼이나 누르세요",
+    "match over": "경기 종료"
   },
   "game/ui/lobby/stage_banner.gdc": {
     "see all stages": "모든 스테이지 보기",
@@ -1214,7 +1248,8 @@
   },
   "game/ui/migration_cover.gdc": {
     "host has quit, migration in progress...": "호스트가 나갔습니다. 호스트 이전 중...",
-    "press esc or start to leave to the menu": "ESC 또는 Start를 눌러 메뉴로 나가기"
+    "press esc or start to leave to the menu": "ESC 또는 Start를 눌러 메뉴로 나가기",
+    "left the migration": "호스트 이전 중 나갔습니다"
   },
   "game/ui/pause_menu.gdc": {
     "join home": "홈 팀 참가",
@@ -1732,7 +1767,14 @@
     "reach all-star rank for the first time": "처음으로 올스타 랭크 달성",
     "National": "국가대표",
     "reach national rank for the first time": "처음으로 국가대표 랭크 달성",
-    "play a match of 4v4 or bigger": "4v4 이상 규모의 경기 플레이"
+    "play a match of 4v4 or bigger": "4v4 이상 규모의 경기 플레이",
+    "spikes": "스파이크",
+    "receives": "리시브",
+    "blocks": "블로킹",
+    "open 5 gifts": "선물 5개 열기",
+    "play 2 ranked matches": "랭크전 2회 플레이",
+    "win 5 ranked matches": "랭크전 5회 승리",
+    "play a match in the snow": "눈 오는 날 경기 플레이"
   },
   "game/guide/guide_tokens.gdc": {
     "left stick": "왼쪽 스틱",
@@ -1804,7 +1846,13 @@
     "your opponent left the match": "상대가 경기를 떠났습니다",
     "the other team left the match": "상대 팀이 경기를 떠났습니다",
     "the other team has disconnected, match ending in %s if they do not reconnect": "상대 팀의 연결이 끊겼습니다. 재접속하지 않으면 %s 후 경기가 종료됩니다",
-    "result pending, your rank updates soon": "결과 확인 중입니다. 랭크가 곧 업데이트됩니다"
+    "result pending, your rank updates soon": "결과 확인 중입니다. 랭크가 곧 업데이트됩니다",
+    "in a ranked match": "랭크 경기 중",
+    "waiting for the other players": "다른 플레이어를 기다리는 중",
+    "that is a ranked match": "랭크전 경기입니다",
+    "line fault": "라인 폴트",
+    "four touches": "포 터치",
+    "ball out": "볼 아웃"
   },
   "game/replay/replay_viewer.gdc": {
     "finish a match to save your first replay": "경기를 완료해 첫 리플레이를 저장하세요",
@@ -1935,7 +1983,8 @@
     "back": "뒤로",
     "auto fire sets": "자동 토스",
     "dump hold": "덤프 홀드",
-    "%.2f s": "%.2f초"
+    "%.2f s": "%.2f초",
+    "profiles can't be switched during a ranked search": "랭크 검색 중에는 프로필을 변경할 수 없습니다"
   },
   "game/ui/how_to_play.gdc": {
     "go to freeplay": "자유 연습으로 이동",
@@ -1981,7 +2030,8 @@
     "finding a match": "경기 찾는 중",
     "matchmaking...": "매치메이킹 중...",
     "cancel": "취소",
-    "match found!": "경기를 찾았습니다!"
+    "match found!": "경기를 찾았습니다!",
+    "searching": "검색 중"
   },
   "game/ui/menu_copy.gdc": {
     "play matches worldwide": "전 세계 플레이어와 경기 플레이",
@@ -2027,7 +2077,8 @@
     "the mirrored court floor": "거울처럼 비치는 코트 바닥 효과",
     "hair and accessories swing as you move. off saves some performance": "움직임에 따라 머리카락과 장식이 흔들립니다. 끄면 성능이 향상됩니다",
     "frame rate readout": "프레임률 표시",
-    "play for your rank in 2v2, 4v4 and 6v6": "2v2, 4v4, 6v6에서 랭크를 걸고 플레이"
+    "play for your rank in 2v2, 4v4 and 6v6": "2v2, 4v4, 6v6에서 랭크를 걸고 플레이",
+    "climb ranks and play competitively": "랭크를 올리며 경쟁전 플레이"
   },
   "game/ui/player_list_overlay.gdc": {
     "teams & players": "팀 및 플레이어",
@@ -2074,7 +2125,11 @@
     "set": "세트",
     "ast": "어시스트",
     "ace": "에이스",
-    "dig": "디그"
+    "dig": "디그",
+    "rec": "리시브",
+    "mvp": "MVP",
+    "you": "나",
+    "cpu": "CPU"
   },
   "game/ui/style/eye_button.gdc": {
     "hide": "숨기기",
@@ -2237,7 +2292,16 @@
     "share": "공유",
     "clear": "비우기",
     "ready!": "준비 완료!",
-    "cancel": "취소"
+    "cancel": "취소",
+    "undo": "실행 취소",
+    "redo": "다시 실행",
+    "rotation": "회전",
+    "size": "크기",
+    "position": "위치",
+    "which legs": "다리 선택",
+    "right sock": "오른쪽 양말",
+    "left sock": "왼쪽 양말",
+    "ready": "준비"
   },
   "game/character/player_card.gdc": {
     "move: lmb      resize: scroll": "이동: 좌클릭      크기: 스크롤",
@@ -2293,7 +2357,9 @@
     "nobody left to take over": "호스트를 이어받을 플레이어가 남아있지 않습니다",
     "couldn't take over hosting": "호스트 인계에 실패했습니다",
     "couldn't reach the new host": "새 호스트에 연결할 수 없습니다",
-    "migration failed, %s": "호스트 이전에 실패했습니다: %s"
+    "migration failed, %s": "호스트 이전에 실패했습니다: %s",
+    "your connection dropped": "연결이 끊어졌습니다",
+    "you lost connection": "연결이 끊어졌습니다"
   },
   "game/net/net.gdc": {
     "a message from %s was filtered": "%s 님의 메시지가 필터링되었습니다",
@@ -2365,7 +2431,11 @@
     "couldn't join the match": "경기에 참가할 수 없습니다",
     "this lobby is for a different rank, searching on": "다른 랭크의 로비여서 계속 검색 중입니다",
     "cpu %d": "CPU %d",
-    "a party member": "파티원"
+    "a party member": "파티원",
+    "player": "플레이어",
+    "steam authenticated": "Steam 인증 완료",
+    "you": "나",
+    "%s's connection to you is too slow for ranked (%d ms)": "%s 님과 연결 속도가 너무 느려 랭크전을 플레이할 수 없습니다 (%d ms)"
   },
   "game/camera/camera_rig.gdc": {
     "first person": "1인칭",
@@ -2468,7 +2538,9 @@
     "Don't mind!": "괜찮아!",
     "One touch!": "원 터치!",
     "High five!": "하이파이브!",
-    "block broken!": "블로킹 뚫림!"
+    "block broken!": "블로킹 뚫림!",
+    "Bring it!": "덤벼 봐!",
+    "Get back!": "뒤로 빠져!"
   },
   "game/replay/view_controls.gdc": {
     "cam: ": "카메라: ",
@@ -2563,7 +2635,8 @@
     "spam / chat flooding": "스팸 / 도배",
     "cheating / exploits": "치트 / 버그 악용",
     "the report system is down for maintenance right now, please try again later!": "신고 시스템이 현재 점검 중입니다. 나중에 다시 시도해 주세요!",
-    "your report couldn't be sent right now, please try again later!": "지금은 신고를 전송할 수 없습니다. 나중에 다시 시도해 주세요!"
+    "your report couldn't be sent right now, please try again later!": "지금은 신고를 전송할 수 없습니다. 나중에 다시 시도해 주세요!",
+    "lag switching / host abuse": "랙 스위치 / 호스트 악용"
   },
   "game/ui/perf_overlay.gdc": {
     "%3.0f fps": "%3.0f FPS"
@@ -2641,7 +2714,21 @@
     "changes in %dh %02dm %02ds": "변경까지 %d시간 %02d분 %02d초",
     "changes in %dm %02ds": "변경까지 %d분 %02d초",
     "first to %d": "%d점 선취",
-    "best of %d": "%d판 다승제"
+    "best of %d": "%d판 다승제",
+    "temporarily disabled": "일시적으로 비활성화됨",
+    "%ss play up to %d divisions above their own": "%s 티어는 자신의 랭크보다 최대 %d디비전 위까지 매칭됩니다",
+    "your party's ranks are too far apart": "파티원의 랭크 차이가 너무 큽니다",
+    "verification error": "인증 오류",
+    "ranked unlocks at level %d (you are level %d)": "레벨 %d부터 랭크전이 잠금 해제됩니다 (현재 레벨 %d)",
+    "currently unavailable": "현재 이용할 수 없음",
+    "every player needs a profile": "모든 플레이어에게 프로필이 필요합니다",
+    "every player needs level %d": "모든 플레이어가 레벨 %d 이상이어야 합니다",
+    "unlocks at level %d": "레벨 %d에 잠금 해제",
+    "play %d more quick matches to unlock": "빠른 대전을 %d회 더 플레이하면 잠금 해제됩니다",
+    "needs your own copy of the game": "게임을 직접 보유해야 합니다",
+    "cannot be ranked this season": "이번 시즌에 랭크를 받을 수 없습니다",
+    "matchmaking penalty: %d:%02d": "매치메이킹 페널티: %d:%02d",
+    "rotation locked": "로테이션 고정됨"
   },
   "game/replay/watch_camera.gdc": {
     "dynamic": "다이내믹",
@@ -2667,7 +2754,8 @@
   "game/ui/restore_card.gdc": {
     "a gift for you!": "선물이 도착했어요!",
     "progress restored": "진행도가 복구되었습니다",
-    "ok": "확인"
+    "ok": "확인",
+    "on %s": "프로필: %s"
   },
   "game/ui/score_table.gdc": {
     "player": "선수",
@@ -2695,5 +2783,64 @@
   },
   "game/ui/achievement_toast.gdc": {
     "achievement unlocked": "업적 달성"
+  },
+  "game/core/gifts.gdc": {
+    "common": "일반",
+    "rare": "희귀",
+    "epic": "영웅",
+    "legendary": "전설",
+    "%s chips": "%s칩",
+    "title effect": "칭호 효과",
+    "accessory": "액세서리",
+    "chips": "칩",
+    "%d-chip title": "%d칩 칭호",
+    "effect (%d+ chips)": "효과 (%d+칩)",
+    "effect (up to %d)": "효과 (최대 %d)"
+  },
+  "game/gifts/gift_opening.gdc": {
+    "to open!": "눌러서 열기!",
+    "click to open!": "클릭해서 열기!",
+    "open another (%d)": "하나 더 열기 (%d)",
+    "chips (you already own everything it could have been)": "칩 (해당 보상을 이미 모두 보유 중)",
+    "%d gifts opened!": "선물 %d개를 열었습니다!"
+  },
+  "game/ui/gifts_page.gdc": {
+    "history (%d new)": "내역 (신규 %d)",
+    "open!": "열기!",
+    "no gifts yet": "보유한 선물 없음",
+    "open all (%d)": "모두 열기 (%d)",
+    "to open": "미개봉",
+    "earned": "획득",
+    "opened": "개봉",
+    "play a match to earn a gift!": "경기를 플레이해 선물을 획득하세요!",
+    "today": "오늘",
+    "  all %d earned, more tomorrow!": "  %d개 모두 획득, 내일 더 받을 수 있어요!",
+    "waiting on other profiles: %s. switch to that profile to open them.": "다른 프로필에 보관 중: %s. 해당 프로필로 전환해 열 수 있어요.",
+    "gift contents": "선물 구성품",
+    "no gifts opened yet": "아직 열어본 선물이 없어요",
+    " (already owned everything it could be)": " (가능한 보상을 이미 모두 보유 중)",
+    "new": "신규",
+    "just now": "방금 전",
+    "%dm ago": "%d분 전",
+    "%dh ago": "%d시간 전",
+    "%dd ago": "%d일 전"
+  },
+  "game/ui/restore_picker.gdc": {
+    "a gift for you!": "선물이 도착했어요!",
+    "progress restored": "진행도가 복구되었습니다",
+    "+%d coins": "+%d 코인",
+    "level %d": "레벨 %d",
+    "+%d levels": "+%d 레벨",
+    "+%d xp": "+%d XP",
+    "select profile": "프로필 선택",
+    "lv %d": "Lv %d",
+    "lv %d  ->  lv %d": "Lv %d  ->  Lv %d",
+    "    (current)": "    (현재)",
+    "continue": "계속",
+    "later": "나중에",
+    "give it to %s?": "%s 프로필에 적용할까요?",
+    "this can't be moved to another profile afterwards": "적용 후에는 다른 프로필로 옮길 수 없습니다",
+    "yes": "예",
+    "back": "뒤로"
   }
 }

@@ -586,7 +586,8 @@
        "sid": "7.1",
        "title": "채팅과 퀵 챗",
        "body": [
-        "온라인 경기 중에는 텍스트 채팅으로 소통할 수 있습니다. 하지만 게임 진행이 매우 빠르기 때문에, 키보드의 {kb:callout_1} {kb:callout_2} {kb:callout_3} {kb:callout_4} {kb:callout_5} {kb:callout_6} {kb:callout_7} 또는 컨트롤러의 {pad:callout_1} {pad:callout_2} {pad:callout_3} {pad:callout_4} 퀵 챗을 사용해 의사를 전달하거나 감정을 표현할 수도 있습니다. 프로필 조작 설정에서 퀵 챗 내용을 바꾸거나 보조 키를 지정하고, 끌 수도 있습니다.",
+        "온라인 경기 중에는 텍스트 채팅으로 소통할 수 있습니다. 하지만 게임 진행이 매우 빠르기 때문에, 키보드의 {kb:callout_1} {kb:callout_2} {kb:callout_3} {kb:callout_4} {kb:callout_5} {kb:callout_6} {kb:callout_7} {kb:callout_9} {kb:callout_10} 또는 컨트롤러의 {pad:callout_1} {pad:callout_2} {pad:callout_3} {pad:callout_4} 퀵 챗을 사용해 의사를 전달하거나 감정을 표현할 수도 있습니다. 프로필 조작 설정에서 퀵 챗 내용을 바꾸거나 보조 키를 지정하고, 끌 수도 있습니다.",
+        "{kb:callout_8} 키를 누르면 하이파이브를 하려고 손을 듭니다. 손을 든 선수에게 다가가 같은 키를 누르면 손바닥을 마주칩니다. 랠리 사이에는 CPU도 하이파이브를 받아줍니다. 자리를 벗어나면 취소되며, 서브를 위해 공을 들고 있는 선수는 참여할 수 없습니다.",
         "온라인 플레이에서는 항상 매너를 지켜야 한다는 것을 잊지 마세요. 그렇지 않으면 안 좋은 일이 생길 수 있습니다."
        ],
        "image": ""

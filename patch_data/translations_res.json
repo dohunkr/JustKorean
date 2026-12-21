@@ -871,10 +871,6 @@
     "prop": "display_name",
     "ko": "나비 날개"
   },
-  "export-4a6d3aff5f405ce6d75aee71e0207309-rookie.res": {
-    "prop": "text",
-    "ko": "루키"
-  },
   "export-4b692cb70cb05430f938f7519c3870b6-court_king.res": {
     "prop": "text",
     "ko": "코트의 제왕"
@@ -2702,5 +2698,373 @@
   "export-ceead106c85737807d6af7e28f439990-puppy.res": {
     "prop": "text",
     "ko": "멍멍이"
+  },
+  "export-03a7fb32177c20fad2fe66b11556a7a5-stage_jpgym.res": {
+    "prop": "label",
+    "ko": "까마귀 체육관"
+  },
+  "export-053d0372d52accd6bb1b9e63ac54e690-your_turn.res": {
+    "prop": "text",
+    "ko": "네 차례"
+  },
+  "export-0e80948541230d96baeb7e8c826f2f04-earmuffs.res": {
+    "prop": "display_name",
+    "ko": "귀마개"
+  },
+  "export-160af05811a0311979f7eb9baeaf5de0-santa.res": {
+    "prop": "text",
+    "ko": "산타"
+  },
+  "export-19d9500d30ea843f4522ad8188a037a5-merry_christmas.res": {
+    "prop": "text",
+    "ko": "메리 크리스마스"
+  },
+  "export-1d3e4d7385d6f4f4f25606d9e064a425-hot_chocolate.res": {
+    "prop": "text",
+    "ko": "핫초코"
+  },
+  "export-21f0102c22f3b01415b8bc207dc09231-ragebait.res": {
+    "prop": "text",
+    "ko": "어그로"
+  },
+  "export-26dbd13c2181a98b37fab0499f8580c5-tasselcap.res": {
+    "prop": "display_name",
+    "ko": "태슬 모자"
+  },
+  "export-27fdf7d9f82bd7507287def07f64ef1b-leafhat.res": {
+    "prop": "display_name",
+    "ko": "나뭇잎 모자"
+  },
+  "export-2905884450dc865e43d28ff3ff42fdd6-far_off_memory.res": {
+    "prop": "text",
+    "ko": "아득한 기억"
+  },
+  "export-2b9c5f906707910c70f1b8eafe8a7578-detectivehat.res": {
+    "prop": "display_name",
+    "ko": "탐정 모자"
+  },
+  "export-2cd68d738a90bf52b7073eb2316582b6-nigeria.res": {
+    "prop": "text",
+    "ko": "나이지리아"
+  },
+  "export-2ed10628fa29e0edba0a844204e15038-grinch.res": {
+    "prop": "text",
+    "ko": "그린치"
+  },
+  "export-3032b301bc5c012fd2d78201f79df029-coal.res": {
+    "prop": "text",
+    "ko": "석탄"
+  },
+  "export-3181fb342cc334fe0317fb9d5f9468d1-hazard.res": {
+    "prop": "text",
+    "ko": "위험물"
+  },
+  "export-31837c722ca138f604d3ed8e0a8bdfba-alien.res": {
+    "prop": "text",
+    "ko": "외계인"
+  },
+  "export-38081af5d37d468714a06ee26424eeec-slippery_slope.res": {
+    "prop": "text",
+    "ko": "미끄러운 비탈길"
+  },
+  "export-39c4688de431e46b50ae31c18f235a4c-ukraine.res": {
+    "prop": "text",
+    "ko": "우크라이나"
+  },
+  "export-3eeae7b4e1cfe84f1fe32e745a0710ac-pure_love.res": {
+    "prop": "text",
+    "ko": "순애"
+  },
+  "export-42ee2b0785dfaf0300f0502a6a97f99e-give_me_everything.res": {
+    "prop": "text",
+    "ko": "전부 내놔"
+  },
+  "export-4330208882e152fb3c91d490348b93e2-holly_jolly.res": {
+    "prop": "text",
+    "ko": "홀리 졸리"
+  },
+  "export-43d7e6b08660fcfa30a4dea88b952d7b-jingle_bells.res": {
+    "prop": "text",
+    "ko": "징글벨"
+  },
+  "export-47c66a01a6f6776a7d43a535e5e871c3-longing.res": {
+    "prop": "text",
+    "ko": "그리움"
+  },
+  "export-4c659f9c614cf5ee62d48cc3cc9907cd-ranked_mode_pls.res": {
+    "prop": "text",
+    "ko": "랭크전 좀 제발"
+  },
+  "export-51d8de79de6a5d3c80a963b426cf56b5-captainhat.res": {
+    "prop": "display_name",
+    "ko": "선장 모자"
+  },
+  "export-5471a6f3e09335a50adc73bd24771510-elf.res": {
+    "prop": "text",
+    "ko": "엘프"
+  },
+  "export-561a454a5ffc79e7686b11e8b1cb1521-pineconehat.res": {
+    "prop": "display_name",
+    "ko": "솔방울 모자"
+  },
+  "export-5c8255b2f9d8603ace61b4b7de2bd53a-coderot.res": {
+    "prop": "text",
+    "ko": "코드 중독"
+  },
+  "export-5d18aee9f308a3d2ff661146df715e5f-mistletoe.res": {
+    "prop": "label",
+    "ko": "겨우살이"
+  },
+  "export-5e70ff6eccf9c0b2bb964ac040814049-caneback.res": {
+    "prop": "display_name",
+    "ko": "지팡이 사탕"
+  },
+  "export-5f0a1c5a579b62f148d6b14c3481c644-festive.res": {
+    "prop": "text",
+    "ko": "축제 분위기"
+  },
+  "export-5fbd1554dd34fb78cfb124c86b951c4c-everything_man.res": {
+    "prop": "text",
+    "ko": "만능 맨"
+  },
+  "export-658f60e0747ab6b94fcc2a98eb9ca7d2-reindeernose.res": {
+    "prop": "display_name",
+    "ko": "루돌프 코"
+  },
+  "export-69db1d4854825e13c5e76e32cbaa4793-meadowcap.res": {
+    "prop": "display_name",
+    "ko": "초원 캡"
+  },
+  "export-6d049b28581acce3aaffca8654cd2565-naughty_list.res": {
+    "prop": "text",
+    "ko": "나쁜 아이 명단"
+  },
+  "export-722bb0c86826107a4777bbf2ba535bca-christmas_spirit.res": {
+    "prop": "text",
+    "ko": "크리스마스 정신"
+  },
+  "export-744ec5a1025f7ae9a284c0942d1df192-forever_together.res": {
+    "prop": "text",
+    "ko": "영원히 함께"
+  },
+  "export-7451a8b2dec2da698a468c17a1567283-snowfall.res": {
+    "prop": "label",
+    "ko": "내리는 눈"
+  },
+  "export-770c1e048be08adc195c932e85ae918b-fedora.res": {
+    "prop": "display_name",
+    "ko": "페도라"
+  },
+  "export-7ae78b2756a99ae4a4fae1567ce01d14-sheriffhat.res": {
+    "prop": "display_name",
+    "ko": "보안관 모자"
+  },
+  "export-7b29306adaff5972b443c406fa16c9a4-my_domain.res": {
+    "prop": "text",
+    "ko": "내 영역"
+  },
+  "export-7e9b21fd0ab982600626551edd9e2d45-im_you.res": {
+    "prop": "text",
+    "ko": "나는 너다"
+  },
+  "export-81c20186023bedc396b95bbceeae9e08-dessert.res": {
+    "prop": "text",
+    "ko": "디저트!"
+  },
+  "export-8224e16ee9a05e299625e41a901fb243-punkbeanie.res": {
+    "prop": "display_name",
+    "ko": "펑크 비니"
+  },
+  "export-82368c878469212eaefbe032f015d143-jane_volleyball.res": {
+    "prop": "text",
+    "ko": "제인 배구"
+  },
+  "export-864de0f944a44e987ec9fe38e3279deb-mistletoe.res": {
+    "prop": "text",
+    "ko": "겨우살이"
+  },
+  "export-8afb0b895649b719cbd5599b29e987d2-blazing_heart.res": {
+    "prop": "text",
+    "ko": "불타는 심장"
+  },
+  "export-8c779a098509d7210974b35f4ed272a9-punk.res": {
+    "prop": "text",
+    "ko": "펑크"
+  },
+  "export-8f6d16238727496e3550bc6cdc82600a-reindeer.res": {
+    "prop": "text",
+    "ko": "순록"
+  },
+  "export-92db35554d3dc6752c6481381edf6ef3-giftback.res": {
+    "prop": "display_name",
+    "ko": "선물 상자"
+  },
+  "export-994d89b373962e86db1b91307808e5b7-day_one.res": {
+    "prop": "text",
+    "ko": "1일차"
+  },
+  "export-9d721736ba3afb8f02a72564ed7c7199-snowman.res": {
+    "prop": "display_name",
+    "ko": "눈사람"
+  },
+  "export-9da7ddb435ae853b01e4d0e782b3c55f-bearhat.res": {
+    "prop": "display_name",
+    "ko": "곰돌이 모자"
+  },
+  "export-9f1f4ccaefc16ae5df913a1c80e04f42-all_my_rage.res": {
+    "prop": "text",
+    "ko": "나의 모든 분노"
+  },
+  "export-9fb0484b3983cf62bdf584180f96a686-humbug.res": {
+    "prop": "text",
+    "ko": "흥, 헛소리"
+  },
+  "export-a0be3c93c43d45d1ef6992ac884ae11c-proceed_with_caution.res": {
+    "prop": "text",
+    "ko": "접근 주의"
+  },
+  "export-a17e6d2a19d4e00c908f38d0288f2c36-arise.res": {
+    "prop": "text",
+    "ko": "일어나라"
+  },
+  "export-a301812cdb69b22777fffc3674d19298-candlehat.res": {
+    "prop": "display_name",
+    "ko": "양초 모자"
+  },
+  "export-a3903a5736251c81d34a6e2688906718-fulfillment.res": {
+    "prop": "text",
+    "ko": "성취감"
+  },
+  "export-a44985eeb894cafb8e2f4279fb96ea0c-bluebellhat.res": {
+    "prop": "display_name",
+    "ko": "초롱꽃 모자"
+  },
+  "export-a6c11b8e544ea6a0be4a66ee07741ce1-hardhat.res": {
+    "prop": "display_name",
+    "ko": "안전모"
+  },
+  "export-a9508920bbcb40d7961b548b5b042ba5-xmas_lights.res": {
+    "prop": "label",
+    "ko": "크리스마스 전구"
+  },
+  "export-aaac0bc9b7974113f87df61c3904ac27-student_driver.res": {
+    "prop": "text",
+    "ko": "초보 운전"
+  },
+  "export-af1288b9a7185d32ed2524b205ad3612-sweet.res": {
+    "prop": "text",
+    "ko": "달콤해!"
+  },
+  "export-b13efa6131c0c1d93935cb113b38c081-laggy.res": {
+    "prop": "text",
+    "ko": "렉 걸림"
+  },
+  "export-b73f4b492061c33bb406a517c7881e13-im_full.res": {
+    "prop": "text",
+    "ko": "배불러"
+  },
+  "export-b797504f44952f57daf8bc38be2b76e7-santahat.res": {
+    "prop": "display_name",
+    "ko": "산타 모자"
+  },
+  "export-b8e3d491779472e622b58973e555c52c-x_mas.res": {
+    "prop": "text",
+    "ko": "X-MAS"
+  },
+  "export-b9e8f71514dbae98d3c4c661738a85f7-antlers.res": {
+    "prop": "display_name",
+    "ko": "사슴 뿔"
+  },
+  "export-bb94212bbff957c6dfa2aa1e0e63b9c5-rush_hour.res": {
+    "prop": "text",
+    "ko": "러시 아워"
+  },
+  "export-bcd0086a837fcf32b42e2dfeb6da4be8-christmas_miracle.res": {
+    "prop": "text",
+    "ko": "크리스마스의 기적"
+  },
+  "export-c0ed7908e8c07cb9838113194d288d00-the_world.res": {
+    "prop": "text",
+    "ko": "더 월드"
+  },
+  "export-c86efdb3fd2f020b9cb1ad8355a6c85c-coco.res": {
+    "prop": "text",
+    "ko": "코코"
+  },
+  "export-c9e777a424e796a7574dad06b8e3b021-tis_the_season.res": {
+    "prop": "text",
+    "ko": "축제의 계절"
+  },
+  "export-ccf9c992cce8a5d13d506928e0a85094-rainbowwitchhat.res": {
+    "prop": "display_name",
+    "ko": "무지개 마녀 모자"
+  },
+  "export-ceb1f1959e268dd5c7d8c2a4efafd729-sanctuary.res": {
+    "prop": "text",
+    "ko": "성역"
+  },
+  "export-ced2233dfc7076de7cdf61b28214d6f3-final_rally.res": {
+    "prop": "text",
+    "ko": "최후의 랠리"
+  },
+  "export-d2411bbeb39b7ecff738fe37bb563481-new_year_new_me.res": {
+    "prop": "text",
+    "ko": "새해, 새로운 나"
+  },
+  "export-d4c2734c5a662b587c73535e1f1dc645-you_and_i.res": {
+    "prop": "text",
+    "ko": "너와 나"
+  },
+  "export-d71d75c287a74f29c80d721d36a502b2-true_love.res": {
+    "prop": "text",
+    "ko": "진실한 사랑"
+  },
+  "export-da7ba668bff7f5c79efd8481d9c5114d-just_this_once.res": {
+    "prop": "text",
+    "ko": "딱 한 번만"
+  },
+  "export-dd458822b3caff597e80aaa69f95a33c-flag_ng.res": {
+    "prop": "label",
+    "ko": "나이지리아 국기"
+  },
+  "export-e011aaa44fb73e7d322be2dd9ac79abc-explorerhat.res": {
+    "prop": "display_name",
+    "ko": "탐험 모자"
+  },
+  "export-e5d73b8d49fadf154460a7a203baf066-xmas.res": {
+    "prop": "text",
+    "ko": "크리스마스"
+  },
+  "export-e7c2ffbaaa6c7b9187ef04b3cb523115-pilgrimhat.res": {
+    "prop": "display_name",
+    "ko": "순례자 모자"
+  },
+  "export-e9f4eb5ca5ce06645ca7891128156744-jolly.res": {
+    "prop": "text",
+    "ko": "유쾌한"
+  },
+  "export-ee6baf260201a3ae7736054fb65a1a20-egghat.res": {
+    "prop": "display_name",
+    "ko": "부화 중인 달걀"
+  },
+  "export-f286127910a7de8c929c45130662bfc9-keep_moving_forward.res": {
+    "prop": "text",
+    "ko": "계속 전진"
+  },
+  "export-f59a691d125733c1a182ab3448eb04c6-a_gift.res": {
+    "prop": "text",
+    "ko": "선물"
+  },
+  "export-f910b642e35ce6cd774b638420bf97da-scattered_dream.res": {
+    "prop": "text",
+    "ko": "흩어진 꿈"
+  },
+  "export-fdda2dd90a00da063f31b742d1b8c620-squirehat.res": {
+    "prop": "display_name",
+    "ko": "견습 기사 모자"
+  },
+  "export-ff4f4067e4f5f444fe126f18f5897846-bikerhat.res": {
+    "prop": "display_name",
+    "ko": "바이커 모자"
   }
 }

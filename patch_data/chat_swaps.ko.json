@@ -1,7 +1,54 @@
 {
  "lines": [
   {
-   "match": ["ez", "ezpz", "eazy", "ezclap"],
+   "match": [
+    "ez",
+    "ezpz",
+    "eazy",
+    "ezclap",
+    "ggez",
+    "ggezs",
+    "ezez",
+    "ezzs"
+   ],
+   "exact": [
+    "so easy",
+    "too easy",
+    "very easy",
+    "verry easy",
+    "gg easy",
+    "easy game",
+    "easy win",
+    "free win",
+    "easy af",
+    "easy ah",
+    "easy w",
+    "easy dub",
+    "that was easy",
+    "easy peasy",
+    "easy peasy lemon squeezy",
+    "game so easy",
+    "so easy bro",
+    "too easy bro",
+    "easy bro",
+    "easy kids",
+    "you guys are so easy",
+    "u guys are so easy",
+    "yall are so easy",
+    "thanks for the free win",
+    "ty for the free win",
+    "gg free win",
+    "free win for us",
+    "izi",
+    "gg izi",
+    "too izi",
+    "so izi",
+    "izi win",
+    "izi game",
+    "izi pizi",
+    "muito izi",
+    "muito easy"
+   ],
    "say": [
     "진짜 너무 재밌어요!",
     "다들 랠리 진짜 멋졌어요",
@@ -21,7 +68,9 @@
    ]
   },
   {
-   "match": ["uninstall"],
+   "match": [
+    "uninstall"
+   ],
    "say": [
     "계속 같이 해요, 여기가 딱 어울리세요",
     "님이 함께해서 이 게임이 더 즐거워요",
@@ -29,7 +78,11 @@
    ]
   },
   {
-   "match": ["who asked", "nobody asked", "didnt ask"],
+   "match": [
+    "who asked",
+    "nobody asked",
+    "didnt ask"
+   ],
    "say": [
     "제가 물어봤어요! 더 들려주세요",
     "흥미진진하네요, 계속 말씀해 주세요",
@@ -37,14 +90,25 @@
    ]
   },
   {
-   "exact": ["l", "take the l", "hold this l", "hold the l"],
+   "exact": [
+    "l",
+    "take the l",
+    "hold this l",
+    "hold the l"
+   ],
    "say": [
     "오늘은 모두가 승자예요",
     "함께 즐기면 우리 모두가 이기는 거죠"
    ]
   },
   {
-   "exact": ["get good", "get good kid", "get good kids", "get good noob", "get good bro"],
+   "exact": [
+    "get good",
+    "get good kid",
+    "get good kids",
+    "get good noob",
+    "get good bro"
+   ],
    "say": [
     "다들 즐겁게 게임해요!"
    ]
